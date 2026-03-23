@@ -1,0 +1,156 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+.app {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+h1 { margin-bottom: 1.2rem; font-size: 1.8rem; }
+
+.error {
+  background: #ffe0e0;
+  color: #c00;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* ── Controles ── */
+.controles {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.2rem;
+}
+
+.controles button {
+  padding: 0.4rem 0.9rem;
+  border: 2px solid #555;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.controles button:hover { background: #eee; }
+.controles button.activo { background: #4a90d9; color: white; border-color: #4a90d9; }
+
+/* ── Listado ── */
+.no-aulas {
+  padding: 1rem;
+  color: #888;
+  font-style: italic;
+}
+
+.listado {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.aula-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.7rem 1rem;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.aula-numero { font-weight: bold; min-width: 110px; }
+.aula-comentario { flex: 1; color: #555; }
+.aula-centro { color: #888; font-size: 0.85rem; }
+
+.aula-contador {
+  font-size: 0.9rem;
+  color: #555;
+  min-width: 55px;
+  text-align: center;
+}
+
+.btn-contador {
+  padding: 0.3rem 0.7rem;
+  background: #8e44ad;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-contador:hover { background: #7d3c98; }
+
+.btn-borrar {
+  margin-left: auto;
+  padding: 0.3rem 0.7rem;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-borrar:hover { background: #c0392b; }
+
+/* ── Formulario ── */
+.formulario {
+  border-top: 2px solid #eee;
+  padding-top: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.formulario h2 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.formulario input[type="text"],
+.formulario input[type="number"],
+.formulario select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.label-check {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem !important;
+  font-weight: normal !important;
+}
+
+.btn-agregar {
+  align-self: flex-start;
+  padding: 0.6rem 1.2rem;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-agregar:hover { background: #219150; }
